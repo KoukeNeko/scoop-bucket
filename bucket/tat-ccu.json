@@ -1,15 +1,15 @@
 {
-    "version": "0.1.17",
+    "version": "0.1.18",
     "description": "Timetable, eCourse2 and campus services of National Chung Cheng University",
     "homepage": "https://github.com/KoukeNeko/TAT-CCU",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/KoukeNeko/TAT-CCU/releases/download/v0.1.17/TAT-CCU-0.1.17-windows-x64.zip",
-            "hash": "52f75f9593b384cbb7ca44cb98c769ab1d188187f2c8bf991ab4aa5b56abdfe3"
+            "url": "https://github.com/KoukeNeko/TAT-CCU/releases/download/v0.1.18/TAT-CCU-0.1.18-windows-x64.zip",
+            "hash": "0338e03133d52f42ae13484755a4df7ff4643f1160fb228a04034beec0ff7b96"
         },
         "arm64": {
-            "url": "https://github.com/KoukeNeko/TAT-CCU/releases/download/v0.1.17/TAT-CCU-0.1.17-windows-arm64.zip",
-            "hash": "ac7dedacfbe98a259e9cd4db8a79552ad9d6308975040a500b036aa78f30f4b7"
+            "url": "https://github.com/KoukeNeko/TAT-CCU/releases/download/v0.1.18/TAT-CCU-0.1.18-windows-arm64.zip",
+            "hash": "0da90a353ee4b0feb8f9e47fcd7df64a5ec808c0a1a58c3163885b82aaded95c"
         }
     },
     "shortcuts": [
