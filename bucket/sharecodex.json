@@ -1,15 +1,15 @@
 {
-    "version": "0.3.69",
+    "version": "0.3.70",
     "description": "Track shared Claude Code and Codex subscription quota",
     "homepage": "https://github.com/KoukeNeko/ShareCodex",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/KoukeNeko/ShareCodex/releases/download/v0.3.69/ShareCodex-windows-amd64.zip",
-            "hash": "1968563b9a6648ce790e6bf826c2fb367dbd28f6bc217318942a961e99cdc4b6"
+            "url": "https://github.com/KoukeNeko/ShareCodex/releases/download/v0.3.70/ShareCodex-windows-amd64.zip",
+            "hash": "b20c62c6251b7feaf42a534c59be856bd2551cdc16858155515894eb18f8c284"
         },
         "arm64": {
-            "url": "https://github.com/KoukeNeko/ShareCodex/releases/download/v0.3.69/ShareCodex-windows-arm64.zip",
-            "hash": "e33c9ff6a4f4d53da4b4f9ad8dc454231f6f536e7d2b6a62ee1578159a96e0f3"
+            "url": "https://github.com/KoukeNeko/ShareCodex/releases/download/v0.3.70/ShareCodex-windows-arm64.zip",
+            "hash": "f51016fd75505bff2c4244f297fa27296d1f41f558c28b83d01570e2d1f842dc"
         }
     },
     "pre_install": "Get-Process ShareCodex -ErrorAction SilentlyContinue | Stop-Process -Force -PassThru | Wait-Process",
