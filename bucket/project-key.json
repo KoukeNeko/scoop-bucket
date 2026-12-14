@@ -1,5 +1,5 @@
 {
-  "version": "0.18.1",
+  "version": "0.18.2",
   "description": "Zhuyin input method",
   "homepage": "https://github.com/KoukeNeko/Project-Key",
   "license": "MIT",
@@ -9,12 +9,12 @@
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/KoukeNeko/Project-Key/releases/download/v0.18.1/ProjectKey-0.18.1-windows-x64.zip",
-      "hash": "abc1626530da2b363008fc853277c98cf6b12a615b85ff4b488f0d3a9a264185"
+      "url": "https://github.com/KoukeNeko/Project-Key/releases/download/v0.18.2/ProjectKey-0.18.2-windows-x64.zip",
+      "hash": "7a328853264d8f406bcef2d14b9b857ab554ca52ad95c45a3b996c47d2785baf"
     },
     "arm64": {
-      "url": "https://github.com/KoukeNeko/Project-Key/releases/download/v0.18.1/ProjectKey-0.18.1-windows-arm64.zip",
-      "hash": "c4ebbc4fb61be9fde3e52af66275d48a8eafcf3dda048d76703a717dfd67ac14"
+      "url": "https://github.com/KoukeNeko/Project-Key/releases/download/v0.18.2/ProjectKey-0.18.2-windows-arm64.zip",
+      "hash": "9d4cd213cc3e831b709fd78383be66b049f1aaa5851290074cbc8f7a5d5eb9f2"
     }
   },
   "installer": {
