@@ -10,11 +10,11 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/KoukeNeko/Project-Key/releases/download/v0.20.0/ProjectKey-0.20.0-windows-x64.zip",
-      "hash": "b75e36308fa674bde7283c920896906c03d4953c424a2b29ae40e0f0b06b1322"
+      "hash": "1061490a5c21968982c6cf50140bd9a5ca237182894e2f1dd76bfb4c0eb77dc9"
     },
     "arm64": {
       "url": "https://github.com/KoukeNeko/Project-Key/releases/download/v0.20.0/ProjectKey-0.20.0-windows-arm64.zip",
-      "hash": "9c5376f3b194b41825e1ad2522bf79639c4a21f9f05da3c8ceb3339c611eeba5"
+      "hash": "4b442e8e92e5ea1046964d0c15168fd9e2a06d23c71e65bbadbc9e3b1fd32058"
     }
   },
   "installer": {
