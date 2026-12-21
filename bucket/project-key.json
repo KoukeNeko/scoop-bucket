@@ -1,20 +1,23 @@
 {
-  "version": "0.20.0",
+  "version": "0.21.1",
   "description": "Zhuyin input method",
   "homepage": "https://github.com/KoukeNeko/Project-Key",
-  "license": "MIT",
+  "license": {
+    "identifier": "LicenseRef-MITNC-1.0",
+    "url": "https://github.com/KoukeNeko/Project-Key/blob/main/LICENSE"
+  },
   "notes": [
     "Installing and removing ask Windows for administrator rights: the input method is installed into C:\\Program Files\\Project Key and registered there.",
     "Add Project Key in Settings > Time & language > Language & region."
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/KoukeNeko/Project-Key/releases/download/v0.20.0/ProjectKey-0.20.0-windows-x64.zip",
-      "hash": "1061490a5c21968982c6cf50140bd9a5ca237182894e2f1dd76bfb4c0eb77dc9"
+      "url": "https://github.com/KoukeNeko/Project-Key/releases/download/v0.21.1/ProjectKey-0.21.1-windows-x64.zip",
+      "hash": "8a6c7583cf78018edacafbcd7440b0f30e1894f2abe17ba1d98971c1c3c81b4c"
     },
     "arm64": {
-      "url": "https://github.com/KoukeNeko/Project-Key/releases/download/v0.20.0/ProjectKey-0.20.0-windows-arm64.zip",
-      "hash": "4b442e8e92e5ea1046964d0c15168fd9e2a06d23c71e65bbadbc9e3b1fd32058"
+      "url": "https://github.com/KoukeNeko/Project-Key/releases/download/v0.21.1/ProjectKey-0.21.1-windows-arm64.zip",
+      "hash": "3114ccfaf27ce6e8921aeb4f8fb2b722ccd159cf6c420dbb43f0e41dfa233140"
     }
   },
   "installer": {
