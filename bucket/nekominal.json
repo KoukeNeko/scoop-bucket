@@ -1,16 +1,16 @@
 {
-    "version": "0.2.36",
+    "version": "0.2.37",
     "description": "A Windows terminal in Rust for coding agents: Claude Code, including its full-screen mode, runs in it",
     "homepage": "https://github.com/KoukeNeko/scoop-bucket#nekominal",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/KoukeNeko/scoop-bucket/releases/download/nekominal-v0.2.36/Nekominal-0.2.36-windows-x64.zip",
-            "hash": "e46d9a78839fe42cbb5b86179a7c726d1e21fae178a5a65bed7a2b9cdd52e1cc"
+            "url": "https://github.com/KoukeNeko/scoop-bucket/releases/download/nekominal-v0.2.37/Nekominal-0.2.37-windows-x64.zip",
+            "hash": "5cfdfa7b1319f7ea6711355f2fa15ca854f6357ac0b858338bc2ea06360205d5"
         },
         "arm64": {
-            "url": "https://github.com/KoukeNeko/scoop-bucket/releases/download/nekominal-v0.2.36/Nekominal-0.2.36-windows-arm64.zip",
-            "hash": "93d586acbcb5a5a877c32eb0f59af82009720195b1d1ea9e808db86fbc2d2ffa"
+            "url": "https://github.com/KoukeNeko/scoop-bucket/releases/download/nekominal-v0.2.37/Nekominal-0.2.37-windows-arm64.zip",
+            "hash": "edcb51520eb726a2d957ce0ddd72a20741fed080ac7c39aa423d9a211c8d4fb5"
         }
     },
     "env_add_path": ".",
